@@ -1,0 +1,133 @@
+body { 
+  font-family: Arial, sans-serif;
+  background: #222; color: #eee;
+}
+#chat-box {
+  position: relative;
+  width: 75%;
+  height: fit-content;
+  left:12.5%;
+  padding: 20px;
+  top: 70px;
+  overflow-y: visible;
+}
+.message {
+  margin: 10px 0;
+  height: fit-content;
+  padding: 5px 10px;
+  max-width: 60%;
+}
+.message-box {
+  padding: 5px 10px;
+  background-color: #333;
+  border-radius: 10px;
+  width: fit-content;
+  height: fit-content;
+  word-wrap: break-word;
+}
+.user {
+  align-self: flex-end;
+}
+.user p {
+  position: relative;
+  text-align: right;
+  width:100%;
+}
+.message p {
+  margin: 0px;
+}
+.bot {
+  align-self: flex-start;
+}
+#bottom-bar {
+  position: fixed;
+  background: #4A4A4A;
+  bottom: 20px;
+  left: 20%;
+  height: 60px;
+  border-radius: 10px;
+  width:60%;
+}
+#input-box {
+  left: 0px;
+  padding: 10px;
+  width:95%;
+  display: flex;
+}
+#user-input {
+  border-radius: 5px;
+  width: calc(100% - 40px);
+  bottom: 30px;
+  border: none;
+  height: 40px;
+}
+.send {
+  position: absolute;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #4fc3f7;
+  color: black;
+  cursor: pointer;
+}
+.send:hover {
+  background: #81d4fa;
+}
+#settings {
+  width: 70px;
+  height: 70px;
+  position:fixed;
+  top:0px;
+  right:0pc;
+  color: #DDD;
+}
+#settings:hover {
+  background: #EEE; 
+}
+
+#right-bar {
+  display: none;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  width: 20%;
+  height: 100%;
+  background: #AAA;
+}
+
+#top-bar {
+  position: fixed;
+  background: #4A4A4A;
+  width: 100%;
+  left: 0px;
+  top: 0px;
+  height: 70px;
+}
+.msg-line {
+  flex-direction: column;
+  display: inline-flex;
+  position: relative;
+  height: fit-content;
+  width: 100%;
+}
+
+#newChat {
+  width: 50%;
+  position: absolute;
+  left: 25%;
+  top: 30px;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+#systemPrompt {  
+  width: 50%;
+  height: 25%;
+  resize:none;
+  position: absolute;
+  left: 25%;
+  top: 90px;
+}

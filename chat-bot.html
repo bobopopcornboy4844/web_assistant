@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Local AI Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="chat-box">
+    </div>
+    <div style="width: 100%;height: 150px;"></div>
+    <div id="top-bar">
+
+        <h2 style="text-align:center;">&#128172 Local AI Chat</h2>
+        <button onclick='openS()' style='color:#000;' id='settings'><svg style="width:30px;height:30px;" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M87.687 45.077c-.313-2.433-.816-4.807-1.542-7.079l8.145-11.73-5.827-7.515-.094-.123-5.824-7.514-12.955 5.577c-2.041-1.265-4.192-2.362-6.459-3.219L59.42 0H40.586l-3.709 13.474c-2.27.857-4.421 1.955-6.463 3.222l-12.957-5.577-5.825 7.514-.097.124-5.822 7.517 8.146 11.731a39.832 39.832 0 0 0-1.544 7.079L0 52.032l2.08 9.375.033.15 2.08 9.375 14.001.761a39.157 39.157 0 0 0 4.4 5.668l-2.396 14.227 8.416 4.173.138.067L37.169 100l9.309-10.796c1.161.109 2.335.173 3.524.173s2.358-.074 3.52-.184l9.317 10.804 8.415-4.173.141-.066 8.413-4.172-2.396-14.228a39.06 39.06 0 0 0 4.4-5.672l14-.759 2.078-9.375.035-.154L100 52.025zM50.003 34.51c8.435 0 15.272 7.035 15.272 15.719 0 8.679-6.839 15.717-15.272 15.717-8.436 0-15.272-7.038-15.272-15.717 0-8.684 6.838-15.719 15.272-15.719z"></path></svg>Settings</button>
+    </div>
+    <div id="bottom-bar">
+        <div id="input-box">
+            <input id="user-input" placeholder="Type your message..." autofocus />
+            <button class="send" onclick="sendMessage()"><svg viewBox="0 0 24 24" fill="none" height="2em" color="var(--icon-inverted)"><path d="M3.113 6.178C2.448 4.073 4.64 2.202 6.615 3.19l13.149 6.575c1.842.921 1.842 3.55 0 4.472l-13.15 6.575c-1.974.987-4.166-.884-3.501-2.99L4.635 13H9a1 1 0 1 0 0-2H4.635z" fill="currentColor"></path></svg></button>
+        </div>
+    </div>
+  
+    <div id="right-bar">
+        <button onclick='newChat()' id='newChat'>New Chat</button>
+        <textarea placeholder='Sytem Prompt' id='systemPrompt'></textarea>
+    </div>
+</body>
+<script src="main.js"></script>
+</html>
